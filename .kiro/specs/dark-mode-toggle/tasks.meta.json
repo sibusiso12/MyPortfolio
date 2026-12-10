@@ -1,0 +1,213 @@
+{
+  "pbtResults": {},
+  "executionHistory": {
+    "1.1. Ensure the `<button id=\"theme-toggle\">` inside `<nav id=\"navbar\">` carries `aria-label=\"Toggle dark mode\"` and has `🌙` as its initial text content": [
+      {
+        "executionId": "cfb3ec63-14d7-41d7-bc70-7d62914a5334",
+        "chatSessionId": "sess_ed86088b-e89f-464c-bbe6-7c5769d9b9fb",
+        "timestamp": 1796919102349
+      },
+      {
+        "executionId": "cfb3ec63-14d7-41d7-bc70-7d62914a5334",
+        "chatSessionId": "sess_ed86088b-e89f-464c-bbe6-7c5769d9b9fb",
+        "timestamp": 1796919109997
+      },
+      {
+        "executionId": "cfb3ec63-14d7-41d7-bc70-7d62914a5334",
+        "chatSessionId": "sess_ed86088b-e89f-464c-bbe6-7c5769d9b9fb",
+        "timestamp": 1796919118719
+      }
+    ],
+    "1.2. Confirm the element is a native `<button>` (not a `<div>` or `<span>`) so keyboard focus and Enter/Space activation work without extra attributes": [
+      {
+        "executionId": "cfb3ec63-14d7-41d7-bc70-7d62914a5334",
+        "chatSessionId": "sess_ed86088b-e89f-464c-bbe6-7c5769d9b9fb",
+        "timestamp": 1796919103087
+      },
+      {
+        "executionId": "cfb3ec63-14d7-41d7-bc70-7d62914a5334",
+        "chatSessionId": "sess_ed86088b-e89f-464c-bbe6-7c5769d9b9fb",
+        "timestamp": 1796919111781
+      },
+      {
+        "executionId": "cfb3ec63-14d7-41d7-bc70-7d62914a5334",
+        "chatSessionId": "sess_ed86088b-e89f-464c-bbe6-7c5769d9b9fb",
+        "timestamp": 1796919121942
+      }
+    ],
+    "2.1. Add any missing light-theme tokens to `:root`; the block must define `--bg`, `--surface`, `--text`, `--muted`, `--accent`, `--accent2`, `--border`, `--radius`, and `--nav-h`": [
+      {
+        "executionId": "cfb3ec63-14d7-41d7-bc70-7d62914a5334",
+        "chatSessionId": "sess_ed86088b-e89f-464c-bbe6-7c5769d9b9fb",
+        "timestamp": 1796919103467
+      },
+      {
+        "executionId": "cfb3ec63-14d7-41d7-bc70-7d62914a5334",
+        "chatSessionId": "sess_ed86088b-e89f-464c-bbe6-7c5769d9b9fb",
+        "timestamp": 1796919126646
+      },
+      {
+        "executionId": "cfb3ec63-14d7-41d7-bc70-7d62914a5334",
+        "chatSessionId": "sess_ed86088b-e89f-464c-bbe6-7c5769d9b9fb",
+        "timestamp": 1796919148951
+      }
+    ],
+    "2.2. Add any missing dark overrides to `[data-theme=\"dark\"]`; the block must override `--bg`, `--surface`, `--text`, `--muted`, and `--border` with dark-palette values": [
+      {
+        "executionId": "cfb3ec63-14d7-41d7-bc70-7d62914a5334",
+        "chatSessionId": "sess_ed86088b-e89f-464c-bbe6-7c5769d9b9fb",
+        "timestamp": 1796919103609
+      },
+      {
+        "executionId": "cfb3ec63-14d7-41d7-bc70-7d62914a5334",
+        "chatSessionId": "sess_ed86088b-e89f-464c-bbe6-7c5769d9b9fb",
+        "timestamp": 1796919128702
+      },
+      {
+        "executionId": "cfb3ec63-14d7-41d7-bc70-7d62914a5334",
+        "chatSessionId": "sess_ed86088b-e89f-464c-bbe6-7c5769d9b9fb",
+        "timestamp": 1796919146208
+      }
+    ],
+    "2.3. Set `transition: background 0.3s, color 0.3s` on `body` so colour changes animate smoothly": [
+      {
+        "executionId": "cfb3ec63-14d7-41d7-bc70-7d62914a5334",
+        "chatSessionId": "sess_ed86088b-e89f-464c-bbe6-7c5769d9b9fb",
+        "timestamp": 1796919103735
+      },
+      {
+        "executionId": "cfb3ec63-14d7-41d7-bc70-7d62914a5334",
+        "chatSessionId": "sess_ed86088b-e89f-464c-bbe6-7c5769d9b9fb",
+        "timestamp": 1796919130639
+      },
+      {
+        "executionId": "cfb3ec63-14d7-41d7-bc70-7d62914a5334",
+        "chatSessionId": "sess_ed86088b-e89f-464c-bbe6-7c5769d9b9fb",
+        "timestamp": 1796919139618
+      }
+    ],
+    "2.4. Replace any hardcoded colour values in the `#theme-toggle` rule with `var(--border)` and `var(--text)` respectively": [
+      {
+        "executionId": "cfb3ec63-14d7-41d7-bc70-7d62914a5334",
+        "chatSessionId": "sess_ed86088b-e89f-464c-bbe6-7c5769d9b9fb",
+        "timestamp": 1796919103884
+      },
+      {
+        "executionId": "cfb3ec63-14d7-41d7-bc70-7d62914a5334",
+        "chatSessionId": "sess_ed86088b-e89f-464c-bbe6-7c5769d9b9fb",
+        "timestamp": 1796919132752
+      },
+      {
+        "executionId": "cfb3ec63-14d7-41d7-bc70-7d62914a5334",
+        "chatSessionId": "sess_ed86088b-e89f-464c-bbe6-7c5769d9b9fb",
+        "timestamp": 1796919142375
+      }
+    ],
+    "3.1. Retrieve `#theme-toggle` with `document.getElementById('theme-toggle')` at the top of the dark-mode block; add a null guard (`if (!toggle) return`) before any usage": [
+      {
+        "executionId": "cfb3ec63-14d7-41d7-bc70-7d62914a5334",
+        "chatSessionId": "sess_ed86088b-e89f-464c-bbe6-7c5769d9b9fb",
+        "timestamp": 1796919104024
+      },
+      {
+        "executionId": "cfb3ec63-14d7-41d7-bc70-7d62914a5334",
+        "chatSessionId": "sess_ed86088b-e89f-464c-bbe6-7c5769d9b9fb",
+        "timestamp": 1796919155518
+      },
+      {
+        "executionId": "cfb3ec63-14d7-41d7-bc70-7d62914a5334",
+        "chatSessionId": "sess_ed86088b-e89f-464c-bbe6-7c5769d9b9fb",
+        "timestamp": 1796919189953
+      }
+    ],
+    "3.2. Implement `applyTheme(dark)`: set `document.documentElement.setAttribute('data-theme', dark ? 'dark' : 'light')`, update `toggle.textContent` to `'☀️'` when dark and `'🌙'` when light, and call `localStorage.setItem('theme', dark ? 'dark' : 'light')`": [
+      {
+        "executionId": "cfb3ec63-14d7-41d7-bc70-7d62914a5334",
+        "chatSessionId": "sess_ed86088b-e89f-464c-bbe6-7c5769d9b9fb",
+        "timestamp": 1796919104120
+      },
+      {
+        "executionId": "cfb3ec63-14d7-41d7-bc70-7d62914a5334",
+        "chatSessionId": "sess_ed86088b-e89f-464c-bbe6-7c5769d9b9fb",
+        "timestamp": 1796919158677
+      },
+      {
+        "executionId": "cfb3ec63-14d7-41d7-bc70-7d62914a5334",
+        "chatSessionId": "sess_ed86088b-e89f-464c-bbe6-7c5769d9b9fb",
+        "timestamp": 1796919187155
+      }
+    ],
+    "3.3. Add initialisation immediately after `applyTheme` is defined: read `const saved = localStorage.getItem('theme')` and call `applyTheme(saved ? saved === 'dark' : window.matchMedia('(prefers-color-scheme: dark)').matches)`": [
+      {
+        "executionId": "cfb3ec63-14d7-41d7-bc70-7d62914a5334",
+        "chatSessionId": "sess_ed86088b-e89f-464c-bbe6-7c5769d9b9fb",
+        "timestamp": 1796919104211
+      },
+      {
+        "executionId": "cfb3ec63-14d7-41d7-bc70-7d62914a5334",
+        "chatSessionId": "sess_ed86088b-e89f-464c-bbe6-7c5769d9b9fb",
+        "timestamp": 1796919196020
+      },
+      {
+        "executionId": "cfb3ec63-14d7-41d7-bc70-7d62914a5334",
+        "chatSessionId": "sess_ed86088b-e89f-464c-bbe6-7c5769d9b9fb",
+        "timestamp": 1796919205077
+      }
+    ],
+    "3.4. Add click listener: `toggle.addEventListener('click', () => applyTheme(document.documentElement.getAttribute('data-theme') !== 'dark'))`": [
+      {
+        "executionId": "cfb3ec63-14d7-41d7-bc70-7d62914a5334",
+        "chatSessionId": "sess_ed86088b-e89f-464c-bbe6-7c5769d9b9fb",
+        "timestamp": 1796919104295
+      },
+      {
+        "executionId": "cfb3ec63-14d7-41d7-bc70-7d62914a5334",
+        "chatSessionId": "sess_ed86088b-e89f-464c-bbe6-7c5769d9b9fb",
+        "timestamp": 1796919198293
+      },
+      {
+        "executionId": "cfb3ec63-14d7-41d7-bc70-7d62914a5334",
+        "chatSessionId": "sess_ed86088b-e89f-464c-bbe6-7c5769d9b9fb",
+        "timestamp": 1796919208251
+      }
+    ],
+    "4. Wrap the dark-mode block in a `/* ── Dark / light mode toggle ─── */` section comment in `script.js` to match the existing comment convention": [
+      {
+        "executionId": "cfb3ec63-14d7-41d7-bc70-7d62914a5334",
+        "chatSessionId": "sess_ed86088b-e89f-464c-bbe6-7c5769d9b9fb",
+        "timestamp": 1796919104385
+      },
+      {
+        "executionId": "cfb3ec63-14d7-41d7-bc70-7d62914a5334",
+        "chatSessionId": "sess_ed86088b-e89f-464c-bbe6-7c5769d9b9fb",
+        "timestamp": 1796919214214
+      },
+      {
+        "executionId": "cfb3ec63-14d7-41d7-bc70-7d62914a5334",
+        "chatSessionId": "sess_ed86088b-e89f-464c-bbe6-7c5769d9b9fb",
+        "timestamp": 1796919220720
+      }
+    ],
+    "1. Update `index.html` — theme toggle button": [
+      {
+        "executionId": "cfb3ec63-14d7-41d7-bc70-7d62914a5334",
+        "chatSessionId": "sess_ed86088b-e89f-464c-bbe6-7c5769d9b9fb",
+        "timestamp": 1796919122064
+      }
+    ],
+    "2. Update `style.css` — colour tokens and transitions": [
+      {
+        "executionId": "cfb3ec63-14d7-41d7-bc70-7d62914a5334",
+        "chatSessionId": "sess_ed86088b-e89f-464c-bbe6-7c5769d9b9fb",
+        "timestamp": 1796919149055
+      }
+    ],
+    "3. Update `script.js` — `applyTheme` function": [
+      {
+        "executionId": "cfb3ec63-14d7-41d7-bc70-7d62914a5334",
+        "chatSessionId": "sess_ed86088b-e89f-464c-bbe6-7c5769d9b9fb",
+        "timestamp": 1796919208441
+      }
+    ]
+  }
+}

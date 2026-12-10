@@ -1,0 +1,13 @@
+{
+  "version": "v1",
+  "hooks": [
+    {
+      "name": "Beginner Friendly Reminder",
+      "trigger": "UserPromptSubmit",
+      "action": {
+        "type": "agent",
+        "prompt": "Reminder: keep your code simple and beginner friendly! Start your reply with \"💡 Keeping it simple and beginner friendly!\""
+      }
+    }
+  ]
+}

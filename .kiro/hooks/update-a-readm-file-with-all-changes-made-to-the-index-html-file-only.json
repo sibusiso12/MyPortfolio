@@ -1,0 +1,15 @@
+{
+  "version": "v1",
+  "hooks": [
+    {
+      "name": "Update a READM file with all changes made to the index.html file only",
+      "trigger": "PostFileSave",
+      "action": {
+        "type": "agent",
+        "prompt": "Kiro, Update a REDAME file with all changes made to the index.html fiile only"
+      },
+      "matcher": ".html",
+      "enabled": true
+    }
+  ]
+}
